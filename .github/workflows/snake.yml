@@ -42,7 +42,11 @@ jobs:
           for path in Path("dist").glob("github-contribution-grid-snake*.svg"):
               svg = path.read_text(encoding="utf-8")
               if "prefers-reduced-motion" not in svg and "</svg>" in svg:
-                  path.write_text(svg.replace("</svg>", freeze + "</svg>", 1), encoding="utf-8")
+                  patched = svg.replace("</svg>", freeze + "</svg>", 1)
+                  # The snake container writes these files as root, so replace
+                  # the file instead of writing into the root-owned inode.
+                  path.unlink()
+                  path.write_text(patched, encoding="utf-8")
           PY
 
       - uses: crazy-max/ghaction-github-pages@v5

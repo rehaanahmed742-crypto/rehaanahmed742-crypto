@@ -216,6 +216,10 @@ def fetch_stars_forks(fetch, user: str, repos: list[dict], months: list[tuple[in
             except Exception as exc:
                 if getattr(exc, "code", None) not in (403, 404):
                     raise
+                # Integration tokens can't read star timestamps; keep the total
+                # (from the repo list) and anchor it at now so the cumulative
+                # line ends at the true count.
+                received_events.append(now)
                 skipped.append(f"{repo['name']} stars ({getattr(exc, 'code', '?')}: {getattr(exc, 'body', '')[:80]})")
                 stars = []
             for item in stars:
