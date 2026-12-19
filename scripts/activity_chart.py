@@ -50,6 +50,11 @@ def esc(value: str) -> str:
 
 
 def make_fetcher(token: str):
+    class FetchError(RuntimeError):
+        def __init__(self, path: str, code: int, body: str):
+            self.path, self.code, self.body = path, code, body
+            super().__init__(f"GitHub API {code} for {path}: {body[:240]}")
+
     def fetch(path: str, accept: str | None = None):
         url = path if path.startswith("http") else f"{API}{path}"
         headers = {
@@ -59,8 +64,15 @@ def make_fetcher(token: str):
             "X-GitHub-Api-Version": "2022-11-28",
         }
         req = urllib.request.Request(url, headers=headers)
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            return json.loads(resp.read().decode("utf-8"))
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            try:
+                body = exc.read().decode("utf-8", "replace").strip()
+            except Exception:
+                body = ""
+            raise FetchError(path, exc.code, body) from None
     return fetch
 
 
@@ -141,13 +153,16 @@ def fetch_contributions(token: str, user: str, now: datetime, start: datetime, m
 def fetch_commit_timing(fetch, user: str, repos: list[dict]):
     cells: Counter[tuple[int, int]] = Counter()
     total = 0
+    skipped = []
     for repo in repos:
         if repo.get("fork"):
             continue
         try:
             commits = paginate(fetch, f"/repos/{user}/{repo['name']}/commits", max_pages=5)
-        except urllib.error.HTTPError as exc:
-            if exc.code in (404, 409):
+        except Exception as exc:
+            code = getattr(exc, "code", None)
+            if code in (403, 404, 409):
+                skipped.append(f"{repo['name']} ({code})")
                 continue
             raise
         for commit in commits:
@@ -162,6 +177,8 @@ def fetch_commit_timing(fetch, user: str, repos: list[dict]):
                 continue
             cells[(dt.weekday(), dt.hour)] += 1
             total += 1
+    if skipped:
+        print(f"activity_chart: skipped commits for {len(skipped)} repo(s): {', '.join(skipped[:5])}", file=sys.stderr)
     return cells, total
 
 
@@ -188,22 +205,37 @@ def fetch_stars_forks(fetch, user: str, repos: list[dict], months: list[tuple[in
             given_events.append(datetime.fromisoformat(ts.replace("Z", "+00:00")))
     # Stars and forks received on original (non-fork) repos only.
     received_events, fork_events = [], []
+    skipped = []
     for repo in repos:
         if repo.get("fork"):
             continue
         if repo.get("stargazers_count", 0) > 0:
-            stars = paginate(fetch, f"/repos/{user}/{repo['name']}/stargazers",
-                             accept="application/vnd.github.star+json", max_pages=5)
+            try:
+                stars = paginate(fetch, f"/repos/{user}/{repo['name']}/stargazers",
+                                 accept="application/vnd.github.star+json", max_pages=5)
+            except Exception as exc:
+                if getattr(exc, "code", None) not in (403, 404):
+                    raise
+                skipped.append(f"{repo['name']} stars ({getattr(exc, 'code', '?')}: {getattr(exc, 'body', '')[:80]})")
+                stars = []
             for item in stars:
                 ts = item.get("starred_at") if isinstance(item, dict) else None
                 if ts:
                     received_events.append(datetime.fromisoformat(ts.replace("Z", "+00:00")))
         if repo.get("forks_count", 0) > 0:
-            forks = paginate(fetch, f"/repos/{user}/{repo['name']}/forks?sort=newest", max_pages=5)
+            try:
+                forks = paginate(fetch, f"/repos/{user}/{repo['name']}/forks?sort=newest", max_pages=5)
+            except Exception as exc:
+                if getattr(exc, "code", None) not in (403, 404):
+                    raise
+                skipped.append(f"{repo['name']} forks ({getattr(exc, 'code', '?')})")
+                forks = []
             for item in forks:
                 ts = item.get("created_at") if isinstance(item, dict) else None
                 if ts:
                     fork_events.append(datetime.fromisoformat(ts.replace("Z", "+00:00")))
+    if skipped:
+        print(f"activity_chart: skipped star/fork calls: {'; '.join(skipped)}", file=sys.stderr)
     series = {
         "given": cumulative(given_events, ends),
         "received": cumulative(received_events, ends),
