@@ -78,6 +78,11 @@ def wrap(text: str, max_chars: int) -> list[str]:
 
 FREEZE_CSS = "@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}"
 
+# GitHub's profile README column is 846px wide; cards sit two-up at 390px each.
+# Author the SVGs at their real display size and map the design space 1:1.
+HERO_W, HERO_H = 846, 320 * 846 / 1200
+CARD_W, CARD_H = 390, 190 * 390 / 560
+
 SNAKE_PATH = [(0, 2), (1, 2), (2, 2), (2, 1), (2, 0), (3, 0), (4, 0), (4, 1), (4, 2), (5, 2), (6, 2)]
 
 
@@ -159,8 +164,9 @@ def hero(theme: str, animated: bool) -> str:
         'values="-0.35 0;0.35 0;-0.35 0" dur="16s" repeatCount="indefinite"/>'
         if animated else ""
     )
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Rehaan Ahmed — AI engineer building agentic systems">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{HERO_W}" height="{HERO_H:.1f}" viewBox="0 0 {HERO_W} {HERO_H:.1f}" role="img" aria-label="Rehaan Ahmed — AI engineer building agentic systems">
   <style>{FREEZE_CSS}</style>
+  <g transform="scale({HERO_W / 1200:.6f})">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="{t['bg']}"/>
@@ -244,6 +250,7 @@ def hero(theme: str, animated: bool) -> str:
     <rect x="0" y="318" width="1200" height="2" fill="url(#rule)"/>
   </g>
   <rect x=".75" y=".75" width="1198.5" height="318.5" rx="19.25" fill="none" stroke="{t['border']}" stroke-width="1.5"/>
+  </g>
 </svg>
 '''
 
@@ -292,8 +299,9 @@ def card(project: dict, theme: str, animated: bool) -> str:
         glow_rect = ""
         style = f'<style>{FREEZE_CSS}</style>'
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" class="card" width="560" height="190" viewBox="0 0 560 190" role="img" aria-label="{esc(project["repo"])} — {esc(project["desc"])}">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" class="card" width="{CARD_W}" height="{CARD_H:.2f}" viewBox="0 0 {CARD_W} {CARD_H:.2f}" role="img" aria-label="{esc(project["repo"])} — {esc(project["desc"])}">
   {style}
+  <g transform="scale({CARD_W / 560:.6f})">
   <defs>
     <clipPath id="card-clip"><rect width="560" height="190" rx="16"/></clipPath>
     <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1">
@@ -320,6 +328,7 @@ def card(project: dict, theme: str, animated: bool) -> str:
   {lines}
   {''.join(chips)}
   <text class="arrow" x="530" y="33" text-anchor="end" font-family="{FONT}" font-size="16" fill="{accent}">↗</text>
+  </g>
 </svg>
 '''
 

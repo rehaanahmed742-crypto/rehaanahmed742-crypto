@@ -22,6 +22,9 @@ from pathlib import Path
 
 API = "https://api.github.com"
 DEFAULT_USER = "rehaanahmed742-crypto"
+# GitHub renders profile READMEs in a fixed 846px column; author at that width
+# so the SVGs display 1:1.
+W = 846
 FONT = "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif"
 MONO = "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace"
 
@@ -262,16 +265,16 @@ def frame_defs(t: dict, height: int, extra: str = "") -> str:
       <stop offset="0%" stop-color="{t['bg']}"/><stop offset="100%" stop-color="{t['bg2']}"/>
     </linearGradient>
     <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="42"/></filter>
-    <clipPath id="frame"><rect width="880" height="{height}" rx="18"/></clipPath>{extra}
+    <clipPath id="frame"><rect width="{W}" height="{height}" rx="18"/></clipPath>{extra}
   </defs>'''
 
 
 def frame_body(t: dict, height: int) -> str:
     return f'''<g clip-path="url(#frame)">
-    <rect width="880" height="{height}" fill="url(#bg)"/>
+    <rect width="{W}" height="{height}" fill="url(#bg)"/>
     <circle cx="820" cy="14" r="130" fill="{t['accent']}" opacity=".08" filter="url(#soft)"/>
   </g>
-  <rect x=".75" y=".75" width="878.5" height="{height - 1.5}" rx="17.25" fill="none" stroke="{t['border']}" stroke-width="1.5"/>'''
+  <rect x=".75" y=".75" width="{W - 1.5}" height="{height - 1.5}" rx="17.25" fill="none" stroke="{t['border']}" stroke-width="1.5"/>'''
 
 
 def header(t: dict, title: str, subtitle: str, pill: str | None = None) -> str:
@@ -281,7 +284,7 @@ def header(t: dict, title: str, subtitle: str, pill: str | None = None) -> str:
     ]
     if pill:
         width = max(72, round(len(pill) * 6.4 + 28))
-        x = 850 - width
+        x = W - 30 - width
         parts.append(f'<rect x="{x}" y="20" width="{width}" height="26" rx="13" fill="{t["surface"]}" stroke="{t["border"]}"/>')
         parts.append(f'<text x="{x + width / 2:.1f}" y="37" text-anchor="middle" font-family="{MONO}" font-size="11" fill="{t["accent"]}">{esc(pill)}</text>')
     return "\n  ".join(parts)
@@ -299,7 +302,7 @@ def chart_contributions(theme: str, months: list[tuple[int, int]], values: list[
     t = THEMES[theme]
     height = 330
     ymax = max(4, math.ceil(max(values + [1]) / 4) * 4)
-    left, right, top, base = 58.0, 850.0, 92.0, 268.0
+    left, right, top, base = 58.0, W - 30.0, 92.0, 268.0
     slot = (right - left) / 12
     bar_w = 34.0
     def ypos(v: float) -> float:
@@ -331,7 +334,7 @@ def chart_contributions(theme: str, months: list[tuple[int, int]], values: list[
       <stop offset="0%" stop-color="{t['bar_from']}"/><stop offset="100%" stop-color="{t['bar_to']}" stop-opacity=".72"/>
     </linearGradient>'''
     subtitle = f"{month_range_label(months)} · monthly totals · UTC"
-    body = f'''<svg xmlns="http://www.w3.org/2000/svg" width="880" height="{height}" viewBox="0 0 880 {height}" role="img" aria-label="Monthly contributions over the last 12 months">
+    body = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{height}" viewBox="0 0 {W} {height}" role="img" aria-label="Monthly contributions over the last 12 months">
   <title>Contributions over time</title>
   {style_block(animated, rules)}
   {frame_defs(t, height, extra)}
@@ -350,7 +353,8 @@ def chart_commits(theme: str, cells: Counter, total: int, animated: bool) -> str
     t = THEMES[theme]
     height = 330
     x0, y0 = 58.0, 96.0
-    cw, ch, gx, gy = 30.0, 22.0, 3.0, 4.0
+    gx, ch, gy = 3.0, 22.0, 4.0
+    cw = (W - 30 - x0 - 23 * gx) / 24
     max_cell = max(cells.values(), default=0)
     items = []
     peak = max(cells.items(), key=lambda kv: kv[1]) if cells else None
@@ -380,7 +384,7 @@ def chart_commits(theme: str, cells: Counter, total: int, animated: bool) -> str
             cx = x0 + hour * (cw + gx) + cw / 2
             hour_labels.append(f'<text x="{cx:.1f}" y="296" text-anchor="middle" font-family="{MONO}" font-size="10" fill="{t["muted"]}">{hour}</text>')
     # legend (top right, under the pill)
-    lx, ly = 682.0, 60.0
+    lx, ly = W - 198.0, 60.0
     legend = [f'<text x="{lx:.1f}" y="{ly + 9:.1f}" font-family="{MONO}" font-size="10" fill="{t["muted"]}">less</text>']
     sx = lx + 30.0
     for i, col in enumerate(t["cells"]):
@@ -390,7 +394,7 @@ def chart_commits(theme: str, cells: Counter, total: int, animated: bool) -> str
     if peak:
         subtitle += f" · peak {DAYS[peak[0][0]]} {peak[0][1]:02d}:00"
     rules = ".cell{transform-box:fill-box;transform-origin:50% 50%;animation:pop .55s cubic-bezier(.22,1,.36,1) both}.cell:hover{filter:brightness(1.22)}@keyframes pop{from{opacity:.1;transform:scale(.7)}to{opacity:1;transform:scale(1)}}"
-    body = f'''<svg xmlns="http://www.w3.org/2000/svg" width="880" height="{height}" viewBox="0 0 880 {height}" role="img" aria-label="Commits by weekday and hour in UTC">
+    body = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{height}" viewBox="0 0 {W} {height}" role="img" aria-label="Commits by weekday and hour in UTC">
   <title>Commits by weekday and hour</title>
   {style_block(animated, rules)}
   {frame_defs(t, height)}
@@ -399,7 +403,7 @@ def chart_commits(theme: str, cells: Counter, total: int, animated: bool) -> str
   {''.join(legend)}
   {''.join(items)}
   {''.join(hour_labels)}
-  <text x="440" y="315" text-anchor="middle" font-family="{MONO}" font-size="10" fill="{t["muted"]}" opacity=".8">hour of day (UTC)</text>
+  <text x="{W / 2}" y="315" text-anchor="middle" font-family="{MONO}" font-size="10" fill="{t["muted"]}" opacity=".8">hour of day (UTC)</text>
 </svg>
 '''
     return body
@@ -410,7 +414,7 @@ def chart_stars(theme: str, months: list[tuple[int, int]], series: dict, counts:
     height = 330
     all_vals = [v for vals in series.values() for v in vals]
     ymax = max(4, math.ceil((max(all_vals + [1]) + 1) / 4) * 4)
-    left, right, top, base = 58.0, 850.0, 110.0, 268.0
+    left, right, top, base = 58.0, W - 30.0, 110.0, 268.0
     slot = (right - left) / 12
     xs = [left + slot * (i + 0.5) for i in range(12)]
     def ypos(v: float) -> float:
@@ -479,7 +483,7 @@ def chart_stars(theme: str, months: list[tuple[int, int]], series: dict, counts:
     </linearGradient>'''
     subtitle = "Cumulative monthly · received counts original repos only · UTC"
     area = f'<path class="fade" d="{area_d}" fill="url(#area)"/>' if animated else f'<path d="{area_d}" fill="url(#area)"/>'
-    body = f'''<svg xmlns="http://www.w3.org/2000/svg" width="880" height="{height}" viewBox="0 0 880 {height}" role="img" aria-label="Stars given, stars received, and forks received over time">
+    body = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{height}" viewBox="0 0 {W} {height}" role="img" aria-label="Stars given, stars received, and forks received over time">
   <title>Stars &amp; forks over time</title>
   {style_block(animated, rules)}
   {frame_defs(t, height, extra)}
