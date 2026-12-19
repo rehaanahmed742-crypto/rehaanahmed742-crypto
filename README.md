@@ -155,7 +155,7 @@ Yes — open an issue on any repo or sign the guestbook below. I read everything
 Newest first. <a href="https://github.com/rehaanahmed742-crypto/rehaanahmed742-crypto/issues/new?title=Guestbook%3A%20message"><b>Sign it →</b></a>
 
 <!-- GUESTBOOK:START -->
-- **@rehaanahmed742-crypto** · 2026-12-19 — Came for the code, stayed for the snake animation. 🐍
+_No messages yet — be the first to sign._
 <!-- GUESTBOOK:END -->
 
 <br>
