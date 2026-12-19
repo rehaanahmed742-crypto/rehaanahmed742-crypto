@@ -30,18 +30,18 @@ MONO = "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mo
 
 THEMES = {
     "dark": {
-        "bg": "#0A0F1E", "bg2": "#0E1730", "surface": "#0F1729", "text": "#F2F6FF",
-        "muted": "#8FA0BF", "border": "#1B2742", "grid": "#233355",
-        "accent": "#7C9CFF", "accent2": "#5EEAD4", "accent3": "#FBBF24",
-        "bar_from": "#7C9CFF", "bar_to": "#3A5FA8",
-        "cells": ["#111B33", "#243B6B", "#3A5FA8", "#5B8CFF", "#5EEAD4"],
+        "bg": "#0B0B0C", "bg2": "#0E0D0D", "surface": "#121112", "text": "#E8E1CE",
+        "muted": "#8A8578", "border": "#2A2724", "grid": "#1F1D1B",
+        "accent": "#D9482F", "accent2": "#E8E1CE", "accent3": "#C98A4B",
+        "bar_from": "#D9482F", "bar_to": "#6E2019",
+        "cells": ["#161414", "#3D1714", "#6E2019", "#A82B20", "#D9482F"],
     },
     "light": {
-        "bg": "#F7F9FD", "bg2": "#EEF3FC", "surface": "#FFFFFF", "text": "#0B1220",
-        "muted": "#55657E", "border": "#DCE4F2", "grid": "#DCE4F2",
-        "accent": "#3B6FF5", "accent2": "#0EA5A5", "accent3": "#D97706",
-        "bar_from": "#3B6FF5", "bar_to": "#0EA5A5",
-        "cells": ["#EEF3FB", "#D7E3FF", "#8FB0FA", "#3B6FF5", "#0EA5A5"],
+        "bg": "#F2EDE1", "bg2": "#ECE5D5", "surface": "#FBF7EC", "text": "#1A1613",
+        "muted": "#6B6154", "border": "#C9BFA9", "grid": "#DFD7C5",
+        "accent": "#B5341F", "accent2": "#1A1613", "accent3": "#9A6324",
+        "bar_from": "#B5341F", "bar_to": "#6B2116",
+        "cells": ["#E6DFCE", "#E4BEB6", "#D68070", "#C04A35", "#9B2318"],
     },
 }
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
@@ -264,29 +264,31 @@ def frame_defs(t: dict, height: int, extra: str = "") -> str:
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="{t['bg']}"/><stop offset="100%" stop-color="{t['bg2']}"/>
     </linearGradient>
-    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="42"/></filter>
-    <clipPath id="frame"><rect width="{W}" height="{height}" rx="18"/></clipPath>{extra}
+    <pattern id="microgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="{t['text']}" stroke-opacity=".025" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect width="{W}" height="{height}" rx="6"/></clipPath>{extra}
   </defs>'''
 
 
 def frame_body(t: dict, height: int) -> str:
     return f'''<g clip-path="url(#frame)">
     <rect width="{W}" height="{height}" fill="url(#bg)"/>
-    <circle cx="820" cy="14" r="130" fill="{t['accent']}" opacity=".08" filter="url(#soft)"/>
+    <rect width="{W}" height="{height}" fill="url(#microgrid)"/>
   </g>
-  <rect x=".75" y=".75" width="{W - 1.5}" height="{height - 1.5}" rx="17.25" fill="none" stroke="{t['border']}" stroke-width="1.5"/>'''
+  <rect x=".75" y=".75" width="{W - 1.5}" height="{height - 1.5}" rx="5.25" fill="none" stroke="{t['border']}" stroke-width="1.5"/>'''
 
 
 def header(t: dict, title: str, subtitle: str, pill: str | None = None) -> str:
     parts = [
-        f'<text x="30" y="35" font-family="{FONT}" font-size="18" font-weight="700" fill="{t["text"]}">{esc(title)}</text>',
-        f'<text x="30" y="56" font-family="{FONT}" font-size="12" fill="{t["muted"]}">{esc(subtitle)}</text>',
+        f'<text x="28" y="34" font-family="{MONO}" font-size="16" font-weight="700"><tspan fill="{t["accent"]}">&gt;</tspan><tspan dx="7" fill="{t["text"]}">{esc(title)}</tspan></text>',
+        f'<text x="28" y="54" font-family="{MONO}" font-size="11" fill="{t["muted"]}">{esc(subtitle)}</text>',
     ]
     if pill:
-        width = max(72, round(len(pill) * 6.4 + 28))
-        x = W - 30 - width
-        parts.append(f'<rect x="{x}" y="20" width="{width}" height="26" rx="13" fill="{t["surface"]}" stroke="{t["border"]}"/>')
-        parts.append(f'<text x="{x + width / 2:.1f}" y="37" text-anchor="middle" font-family="{MONO}" font-size="11" fill="{t["accent"]}">{esc(pill)}</text>')
+        width = max(72, round(len(pill) * 6.8 + 26))
+        x = W - 28 - width
+        parts.append(f'<rect x="{x}" y="20" width="{width}" height="24" rx="4" fill="{t["surface"]}" stroke="{t["border"]}"/>')
+        parts.append(f'<text x="{x + width / 2:.1f}" y="36" text-anchor="middle" font-family="{MONO}" font-size="10.5" fill="{t["accent"]}">{esc(pill)}</text>')
     return "\n  ".join(parts)
 
 
@@ -319,12 +321,12 @@ def chart_contributions(theme: str, months: list[tuple[int, int]], values: list[
         cx = left + slot * (i + 0.5)
         bx = cx - bar_w / 2
         h = max(0.0, (val / ymax) * (base - top))
-        tracks.append(f'<rect x="{bx:.1f}" y="{top}" width="{bar_w}" height="{base - top}" rx="8" fill="{t["surface"]}" opacity=".55"/>')
+        tracks.append(f'<rect x="{bx:.1f}" y="{top}" width="{bar_w}" height="{base - top}" rx="3" fill="{t["surface"]}" opacity=".65"/>')
         if val > 0:
             if animated:
-                bars.append(f'<rect class="bar" style="animation-delay:{0.04 * i:.2f}s" x="{bx:.1f}" y="{base - h:.1f}" width="{bar_w}" height="{h:.1f}" rx="7" fill="url(#bars)"/>')
+                bars.append(f'<rect class="bar" style="animation-delay:{0.04 * i:.2f}s" x="{bx:.1f}" y="{base - h:.1f}" width="{bar_w}" height="{h:.1f}" rx="2" fill="url(#bars)"/>')
             else:
-                bars.append(f'<rect x="{bx:.1f}" y="{base - h:.1f}" width="{bar_w}" height="{h:.1f}" rx="7" fill="url(#bars)"/>')
+                bars.append(f'<rect x="{bx:.1f}" y="{base - h:.1f}" width="{bar_w}" height="{h:.1f}" rx="2" fill="url(#bars)"/>')
             labels.append(f'<text x="{cx:.1f}" y="{base - h - 7:.1f}" text-anchor="middle" font-family="{MONO}" font-size="10.5" fill="{t["text"]}">{val}</text>')
         labels.append(f'<text x="{cx:.1f}" y="294" text-anchor="middle" font-family="{MONO}" font-size="10.5" fill="{t["muted"]}">{MONTHS[mon - 1]}</text>')
         if i == 0 or mon == 1:
@@ -377,7 +379,7 @@ def chart_commits(theme: str, cells: Counter, total: int, animated: bool) -> str
             stroke = ''
             if peak and (day, hour) == peak[0]:
                 stroke = f' stroke="{t["accent3"]}" stroke-width="1.4"'
-            items.append(f'<rect{cls} x="{cx:.1f}" y="{row_y:.1f}" width="{cw}" height="{ch}" rx="5" fill="{fill}"{stroke}><title>{DAYS[day]} {hour:02d}:00 UTC — {count} commit{"s" if count != 1 else ""}</title></rect>')
+            items.append(f'<rect{cls} x="{cx:.1f}" y="{row_y:.1f}" width="{cw}" height="{ch}" rx="2" fill="{fill}"{stroke}><title>{DAYS[day]} {hour:02d}:00 UTC — {count} commit{"s" if count != 1 else ""}</title></rect>')
     hour_labels = []
     for hour in range(24):
         if hour % 3 == 0 or hour == 23:
@@ -437,9 +439,9 @@ def chart_stars(theme: str, months: list[tuple[int, int]], series: dict, counts:
 
     given_pts = points(series["given"])
     area_d = f"M{xs[0]:.1f},{base:.1f} L{given_pts[1:]} L{xs[-1]:.1f},{base:.1f} Z"
-    given_line = f'<path class="ln" d="{given_pts}" stroke="{t["accent"]}" stroke-width="2.8"/>'
-    recv_line = f'<path class="ln b" d="{points(series["received"])}" stroke="{t["accent2"]}" stroke-width="2.6"/>'
-    fork_line = f'<path class="fade" d="{points(series["forks"])}" stroke="{t["accent3"]}" stroke-width="2" stroke-dasharray="6 5" opacity=".9"/>'
+    given_line = f'<path class="ln" fill="none" d="{given_pts}" stroke="{t["accent"]}" stroke-width="2.8"/>'
+    recv_line = f'<path class="ln b" fill="none" d="{points(series["received"])}" stroke="{t["accent2"]}" stroke-width="2.6"/>'
+    fork_line = f'<path class="fade" fill="none" d="{points(series["forks"])}" stroke="{t["accent3"]}" stroke-width="2" stroke-dasharray="6 5" opacity=".9"/>'
     if not animated:
         given_line = given_line.replace(' class="ln"', "")
         recv_line = recv_line.replace(' class="ln b"', "")
@@ -542,10 +544,10 @@ def main() -> int:
             (out / f"chart-{name}-{theme}-static.svg").write_text(builder(theme, False), encoding="utf-8")
             written += 2
 
-    (out / "badge-commits.json").write_text(badge("commits", str(total_commits), "6366F1"), encoding="utf-8")
-    (out / "badge-contributions.json").write_text(badge("contributions · 12 mo", str(sum(values)), "0EA5A5"), encoding="utf-8")
-    (out / "badge-repos.json").write_text(badge("public repos", str(len(repos)), "6366F1"), encoding="utf-8")
-    (out / "badge-stars.json").write_text(badge("stars · original", str(counts["received"]), "D97706"), encoding="utf-8")
+    (out / "badge-commits.json").write_text(badge("commits", str(total_commits), "D9482F"), encoding="utf-8")
+    (out / "badge-contributions.json").write_text(badge("contributions · 12 mo", str(sum(values)), "B5341F"), encoding="utf-8")
+    (out / "badge-repos.json").write_text(badge("public repos", str(len(repos)), "5C564C"), encoding="utf-8")
+    (out / "badge-stars.json").write_text(badge("stars · original", str(counts["received"]), "B87333"), encoding="utf-8")
     print(
         f"activity_chart: {written} SVGs + 4 badges -> {out} | "
         f"contributions={sum(values)} commits={total_commits} repos={len(repos)} "

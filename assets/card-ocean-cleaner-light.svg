@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="card" width="390" height="132.32" viewBox="0 0 390 132.32" role="img" aria-label="ocean-cleaner — A thorough Linux application uninstaller and system cleaner: find leftovers, reclaim space, stay safe.">
   <style>.cursor{animation:blink 1.05s steps(1,end) infinite}@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}.frame{transition:stroke .2s ease}.card:hover .frame{stroke:#B5341F}.card:hover .cursor{fill:#B5341F}@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style>
   <g transform="scale(0.696429)">
-    <rect width="560" height="190" fill="#FBF7EC"/>
+    <rect width="560" height="190" fill="#F7F3E9"/>
     <circle cx="18" cy="15" r="3.4" fill="#B5341F"/>
     <circle cx="30" cy="15" r="3.4" fill="#6B6154" opacity=".6"/>
     <circle cx="42" cy="15" r="3.4" fill="#6B6154" opacity=".3"/>
@@ -9,14 +9,14 @@
     <text x="544" y="19" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#B5341F">[ open ]</text>
     <line x1="0" y1="28" x2="560" y2="28" stroke="#C9BFA9" stroke-width="1"/>
 
-    <text x="16" y="56" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700"><tspan fill="#B5341F">&gt;&#160;</tspan><tspan fill="#1A1613">ocean-cleaner</tspan></text>
+    <text x="16" y="56" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700"><tspan fill="#B5341F">&gt;</tspan><tspan dx="8" fill="#1A1613">ocean-cleaner</tspan></text>
     <text x="16" y="76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#6B6154">A thorough Linux application uninstaller and system</text><text x="16" y="93" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#6B6154">cleaner: find leftovers, reclaim space, stay safe.</text>
     <text class="tag" x="16" y="130" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#B5341F">[Rust]</text><text class="tag" x="73" y="130" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#B5341F">[CLI]</text><text class="tag" x="122" y="130" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#B5341F">[Linux]</text>
 
     <line x1="0" y1="150" x2="560" y2="150" stroke="#C9BFA9" stroke-width="1"/>
     <text x="16" y="172" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#B5341F">$</text>
     <text x="34" y="172" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#6B6154">git clone github.com/ocean-cleaner</text>
-    <rect class="cursor" x="301" y="161" width="8" height="13" fill="#1A1613"/>
+    <rect class="cursor" x="307" y="161" width="8" height="13" fill="#1A1613"/>
     <rect class="frame" x=".75" y=".75" width="558.5" height="188.5" fill="none" stroke="#C9BFA9" stroke-width="1.5"/>
   </g>
 </svg>

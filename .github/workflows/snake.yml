@@ -27,8 +27,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=#5B8CFF&color_dots=#EBEDF0,#C7D2E5,#93B4F5,#5B8CFF,#3A5FA8
-            dist/github-contribution-grid-snake-dark.svg?color_snake=#7C9CFF&color_dots=#1B2742,#233A5E,#3A5FA8,#5B8CFF,#7C9CFF
+            dist/github-contribution-grid-snake.svg?color_snake=#1A1613&color_dots=#E6DFCE,#E4BEB6,#D68070,#C04A35,#9B2318
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#E8E1CE&color_dots=#161414,#3D1714,#6E2019,#A82B20,#D9482F
 
       - name: Freeze snake animation for prefers-reduced-motion
         run: |

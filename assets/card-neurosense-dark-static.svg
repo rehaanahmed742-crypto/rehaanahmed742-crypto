@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="card" width="390" height="132.32" viewBox="0 0 390 132.32" role="img" aria-label="Neurosense — Accessibility-first Flutter app with on-device gesture, object, and sound recognition for blind and low-vision users.">
   <style>@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style>
   <g transform="scale(0.696429)">
-    <rect width="560" height="190" fill="#101012"/>
+    <rect width="560" height="190" fill="#0E0D0D"/>
     <circle cx="18" cy="15" r="3.4" fill="#D9482F"/>
     <circle cx="30" cy="15" r="3.4" fill="#8A8578" opacity=".6"/>
     <circle cx="42" cy="15" r="3.4" fill="#8A8578" opacity=".3"/>
     <text x="56" y="19" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8A8578">~/projects/neurosense</text>
     <text x="544" y="19" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#D9482F">[ open ]</text>
-    <line x1="0" y1="28" x2="560" y2="28" stroke="#2E2C28" stroke-width="1"/>
+    <line x1="0" y1="28" x2="560" y2="28" stroke="#2A2724" stroke-width="1"/>
 
-    <text x="16" y="56" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700"><tspan fill="#D9482F">&gt;&#160;</tspan><tspan fill="#E8E1CE">Neurosense</tspan></text>
+    <text x="16" y="56" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700"><tspan fill="#D9482F">&gt;</tspan><tspan dx="8" fill="#E8E1CE">Neurosense</tspan></text>
     <text x="16" y="76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#8A8578">Accessibility-first Flutter app with on-device</text><text x="16" y="93" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#8A8578">gesture, object, and sound recognition for blind an…</text>
     <text class="tag" x="16" y="130" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#D9482F">[Flutter]</text><text class="tag" x="96" y="130" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#D9482F">[Dart]</text><text class="tag" x="153" y="130" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#D9482F">[On-device ML]</text>
 
-    <line x1="0" y1="150" x2="560" y2="150" stroke="#2E2C28" stroke-width="1"/>
+    <line x1="0" y1="150" x2="560" y2="150" stroke="#2A2724" stroke-width="1"/>
     <text x="16" y="172" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#D9482F">$</text>
     <text x="34" y="172" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8A8578">git clone github.com/neurosense</text>
-    <rect x="278" y="161" width="8" height="13" fill="#E8E1CE"/>
-    <rect class="frame" x=".75" y=".75" width="558.5" height="188.5" fill="none" stroke="#2E2C28" stroke-width="1.5"/>
+    <rect x="284" y="161" width="8" height="13" fill="#E8E1CE"/>
+    <rect class="frame" x=".75" y=".75" width="558.5" height="188.5" fill="none" stroke="#2A2724" stroke-width="1.5"/>
   </g>
 </svg>
