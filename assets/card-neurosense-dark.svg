@@ -1,31 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="card" width="390" height="132.32" viewBox="0 0 390 132.32" role="img" aria-label="Neurosense — Accessibility-first Flutter app with on-device gesture, object, and sound recognition for blind and low-vision users.">
-  <style>.sweep{animation:sweep 7.2s cubic-bezier(.4,0,.2,1) infinite}@keyframes sweep{0%,58%{transform:translateX(-190px)}100%{transform:translateX(760px)}}.frame,.bar,.arrow,.chip,.glow{transition:transform .28s cubic-bezier(.22,1,.36,1),stroke .28s ease,opacity .28s ease,fill .28s ease}.bar{transform-box:fill-box;transform-origin:0 50%}.card:hover .frame{stroke:#F472B6}.card:hover .glow{opacity:.65}.card:hover .bar{transform:scaleX(1.85)}.card:hover .arrow{transform:translate(4px,-4px)}.card:hover .chip{transform:translateY(-2px)}.card:hover .chip rect{fill:#1E3057}@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style>
+  <style>.cursor{animation:blink 1.05s steps(1,end) infinite}@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}.frame{transition:stroke .2s ease}.card:hover .frame{stroke:#D9482F}.card:hover .cursor{fill:#D9482F}@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style>
   <g transform="scale(0.696429)">
-  <defs>
-    <clipPath id="card-clip"><rect width="560" height="190" rx="16"/></clipPath>
-    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#F472B6" stop-opacity=".10"/>
-      <stop offset="45%" stop-color="#F472B6" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#F472B6" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#F472B6" stop-opacity=".16"/>
-      <stop offset="100%" stop-color="#F472B6" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
-  <g clip-path="url(#card-clip)">
-    <rect width="560" height="190" fill="#0F1729"/>
-    <rect width="560" height="190" fill="url(#sheen)"/>
-    <rect class="bar" x="0" y="0" width="4" height="190" fill="#F472B6"/>
-    <g transform="skewX(-18)"><rect class="sweep" x="0" y="-40" width="46" height="280" fill="url(#sweep)"/></g>
-  </g>
-  <rect class="frame" x=".75" y=".75" width="558.5" height="188.5" rx="15.25" fill="none" stroke="#1B2742" stroke-width="1.5"/>
-  <rect class="glow" x=".75" y=".75" width="558.5" height="188.5" rx="15.25" fill="none" stroke="#F472B6" stroke-width="1.8" opacity="0"/>
+    <rect width="560" height="190" fill="#101012"/>
+    <circle cx="18" cy="15" r="3.4" fill="#D9482F"/>
+    <circle cx="30" cy="15" r="3.4" fill="#8A8578" opacity=".6"/>
+    <circle cx="42" cy="15" r="3.4" fill="#8A8578" opacity=".3"/>
+    <text x="56" y="19" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8A8578">~/projects/neurosense</text>
+    <text x="544" y="19" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#D9482F">[ open ]</text>
+    <line x1="0" y1="28" x2="560" y2="28" stroke="#2E2C28" stroke-width="1"/>
 
-  <text x="30" y="33" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="2.5" fill="#F472B6">FEATURED</text>
-  <text x="30" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="650" fill="#F2F6FF">Neurosense</text>
-  <text x="30" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8FA0BF">Accessibility-first Flutter app with on-device gesture, object,</text><text x="30" y="111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8FA0BF">and sound recognition for blind and low-vision users.</text>
-  <g class="chip"><rect x="30" y="141" width="70" height="26" rx="7" fill="#16233D"/><text x="65.0" y="158" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#BFD0EA">Flutter</text></g><g class="chip"><rect x="108" y="141" width="50" height="26" rx="7" fill="#16233D"/><text x="133.0" y="158" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#BFD0EA">Dart</text></g><g class="chip"><rect x="166" y="141" width="105" height="26" rx="7" fill="#16233D"/><text x="218.5" y="158" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#BFD0EA">On-device ML</text></g>
-  <text class="arrow" x="530" y="33" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#F472B6">↗</text>
+    <text x="16" y="56" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700"><tspan fill="#D9482F">&gt;&#160;</tspan><tspan fill="#E8E1CE">Neurosense</tspan></text>
+    <text x="16" y="76" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#8A8578">Accessibility-first Flutter app with on-device</text><text x="16" y="93" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#8A8578">gesture, object, and sound recognition for blind an…</text>
+    <text class="tag" x="16" y="130" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#D9482F">[Flutter]</text><text class="tag" x="96" y="130" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#D9482F">[Dart]</text><text class="tag" x="153" y="130" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#D9482F">[On-device ML]</text>
+
+    <line x1="0" y1="150" x2="560" y2="150" stroke="#2E2C28" stroke-width="1"/>
+    <text x="16" y="172" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#D9482F">$</text>
+    <text x="34" y="172" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8A8578">git clone github.com/neurosense</text>
+    <rect class="cursor" x="278" y="161" width="8" height="13" fill="#E8E1CE"/>
+    <rect class="frame" x=".75" y=".75" width="558.5" height="188.5" fill="none" stroke="#2E2C28" stroke-width="1.5"/>
   </g>
 </svg>

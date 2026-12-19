@@ -5,30 +5,45 @@
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="./assets/hero-light-static.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img src="./assets/hero-light.svg" alt="Rehaan Ahmed — AI engineer building agentic systems" width="100%">
+  <img src="./assets/hero-light.svg" alt="Rehaan Ahmed — AI, ML, Linux, automation" width="100%">
 </picture>
-
-<a href="https://github.com/rehaanahmed742-crypto">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1400&color=6366F1&center=true&vCenter=true&width=680&lines=AI+engineer+building+agentic+systems;RAG+pipelines+that+show+their+sources;Agent+memory+that+remembers+the+deal;Turning+messy+ideas+into+shipped+products" alt="AI engineer building agentic systems">
-</a>
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=rehaanahmed742-crypto&label=profile+views&color=6366F1&style=flat-square" alt="Profile views">
-<img src="https://img.shields.io/github/followers/rehaanahmed742-crypto?label=followers&style=flat-square&color=6366F1&labelColor=0F172A" alt="Followers">
-<img src="https://img.shields.io/badge/focus-agentic%20AI%20%C2%B7%20memory%20%C2%B7%20RAG-0EA5A5?style=flat-square&labelColor=0F172A" alt="Focus">
-
-<br><br>
-
-<a href="#what-im-building"><img src="https://img.shields.io/badge/BUILDING-projects-6366F1?style=for-the-badge&labelColor=0F172A" alt="What I'm building"></a>
-<a href="#github-live"><img src="https://img.shields.io/badge/GITHUB-live%20stats-0EA5A5?style=for-the-badge&labelColor=0F172A" alt="GitHub, live"></a>
-<a href="#toolbox"><img src="https://img.shields.io/badge/TOOLBOX-stack-7C3AED?style=for-the-badge&labelColor=0F172A" alt="Toolbox"></a>
-<a href="#quick-answers"><img src="https://img.shields.io/badge/FAQ-quick%20answers-D97706?style=for-the-badge&labelColor=0F172A" alt="Quick answers"></a>
-<a href="#guestbook"><img src="https://img.shields.io/badge/GUESTBOOK-sign%20it-0EA5A5?style=for-the-badge&labelColor=0F172A" alt="Guestbook"></a>
+<img src="https://komarev.com/ghpvc/?username=rehaanahmed742-crypto&label=profile+views&color=D9482F&style=flat-square" alt="Profile views">
+<img src="https://img.shields.io/github/followers/rehaanahmed742-crypto?label=followers&style=flat-square&color=D9482F&labelColor=0B0B0C" alt="Followers">
+<img src="https://img.shields.io/badge/status-open%20to%20collaboration-0B0B0C?style=flat-square&labelColor=D9482F" alt="Status">
 
 </div>
 
-## What I'm building
+## >_ About
+
+<table>
+<tr>
+<td width="36%" valign="top">
+
+Builder at the intersection of **AI/ML, systems and automation**. I design and ship practical open technology: agent memory, RAG pipelines, full-stack products, and tools for Linux.
+
+<br>
+
+`>` AI / Machine Learning<br>
+`>` Linux & Systems<br>
+`>` Automation & Tooling<br>
+`>` Open Source
+
+</td>
+<td width="64%" valign="top">
+
+**`> EnterprisePilot`** &nbsp; AI-powered retail operations platform: inventory, POS, transfers and human-approved AI proposals.<br>
+**`> Deal Memory Agent`** &nbsp; A sales agent with a memory bank per deal: recalls calls, objections and context.<br>
+**`> NeuroSense`** &nbsp; Multimodal accessibility app: on-device gesture, object and sound recognition.<br>
+**`> Ocean Cleaner`** &nbsp; A thorough Linux uninstaller and system cleaner written in Rust.
+
+</td>
+</tr>
+</table>
+
+## >_ Selected work
 
 <table>
 <tr>
@@ -94,31 +109,7 @@
 
 </details>
 
-## Toolbox
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart">
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
-  <br>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <br>
-  <img src="https://img.shields.io/badge/Agentic_AI-6366F1?style=flat-square" alt="Agentic AI">
-  <img src="https://img.shields.io/badge/RAG-0EA5A5?style=flat-square" alt="RAG">
-  <img src="https://img.shields.io/badge/Agent_Memory-8B5CF6?style=flat-square" alt="Agent memory">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
-</p>
-
-## GitHub, live
+## >_ GitHub, live
 
 <div align="center">
 
@@ -220,12 +211,36 @@ If your system asks for reduced motion, every animated graphic here (hero, cards
 
 </details>
 
-## Quick answers
+## >_ Toolbox
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart">
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
+  <br>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <br>
+  <img src="https://img.shields.io/badge/Agentic_AI-6366F1?style=flat-square" alt="Agentic AI">
+  <img src="https://img.shields.io/badge/RAG-0EA5A5?style=flat-square" alt="RAG">
+  <img src="https://img.shields.io/badge/Agent_Memory-8B5CF6?style=flat-square" alt="Agent memory">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+</p>
+
+## >_ Quick answers
 
 <details>
 <summary><b>What are you working on right now?</b></summary>
 
-Agent memory and retail operations AI — a per-deal memory bank for sales agents, and a multi-branch ops workbench where AI can only <i>propose</i> changes that a human approves.
+Agent memory and retail operations AI: a per-deal memory bank for sales agents, and a multi-branch ops workbench where AI can only <i>propose</i> changes that a human approves.
 </details>
 
 <details>
@@ -237,13 +252,13 @@ Python and TypeScript for most things, Flutter when it needs to run on-device, R
 <details>
 <summary><b>Can we collaborate?</b></summary>
 
-Yes — open an issue on any repo or sign the guestbook below. I read everything.
+Yes: open an issue on any repo or sign the guestbook below. I read everything.
 </details>
 
 <details>
 <summary><b>How can I try or contribute to a project?</b></summary>
 
-Pick any project above — most have setup notes in their README. Found a bug, want a feature, or have an idea to riff on? Open an issue (or a PR) on the repo, or leave a note in the guestbook below. Small, focused contributions are very welcome.
+Pick any project above: most have setup notes in their README. Found a bug, want a feature, or have an idea to riff on? Open an issue (or a PR) on the repo, or leave a note in the guestbook below. Small, focused contributions are very welcome.
 </details>
 
 <details>
@@ -255,19 +270,19 @@ A GitHub Actions workflow runs every 12 hours: it calls the GitHub API, regenera
 <details>
 <summary><b>What timezone is the commit heatmap in?</b></summary>
 
-UTC — commit timestamps come straight from the GitHub API, so the weekday-by-hour grid means the same thing wherever you're reading it.
+UTC: commit timestamps come straight from the GitHub API, so the weekday-by-hour grid means the same thing wherever you're reading it.
 </details>
 
-## Guestbook
+## >_ Guestbook
 
-Newest first — every signature pulls in your GitHub avatar. <a href="https://github.com/rehaanahmed742-crypto/rehaanahmed742-crypto/issues/new?title=Guestbook%3A%20message"><b>Sign it →</b></a>
+Newest first: every signature pulls in your GitHub avatar. <a href="https://github.com/rehaanahmed742-crypto/rehaanahmed742-crypto/issues/new?title=Guestbook%3A%20message"><b>Sign it →</b></a>
 
 <!-- GUESTBOOK:START -->
-_No messages yet — be the first to sign._
+_No messages yet: be the first to sign._
 <!-- GUESTBOOK:END -->
 
 <br>
 
 <div align="center">
-<sub>Thanks for stopping by — go build something.</sub>
+<sub>Thanks for stopping by: go build something.</sub>
 </div>

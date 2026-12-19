@@ -1,98 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="846" height="225.6" viewBox="0 0 846 225.6" role="img" aria-label="Rehaan Ahmed — AI engineer building agentic systems">
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="340" viewBox="0 0 846 340" role="img" aria-label="Rehaan Ahmed — AI, ML, Linux, automation">
   <style>@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style>
-  <g transform="scale(0.705000)">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#F7F9FD"/>
-      <stop offset="100%" stop-color="#EEF3FC"/>
-    </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#5B8CFF" stroke-opacity=".07" stroke-width="1"/>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1A1613" stroke-opacity=".07" stroke-width="1"/>
     </pattern>
-    <linearGradient id="name" x1="-60%" y1="0" x2="160%" y2="0" spreadMethod="reflect">
-      <stop offset="0%" stop-color="#3B6FF5"/>
-      <stop offset="50%" stop-color="#0EA5A5"/>
-      <stop offset="100%" stop-color="#7C3AED"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="-0.35 0;0.35 0;-0.35 0" dur="16s" repeatCount="indefinite"/>
-    </linearGradient>
-    <linearGradient id="rule" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7C9CFF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#22D3EE"/>
-      <stop offset="100%" stop-color="#C084FC" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="55"/>
-    </filter>
-    <clipPath id="frame">
-      <rect x="0" y="0" width="1200" height="320" rx="20"/>
-    </clipPath>
+    <pattern id="scan" width="4" height="3" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#1A1613" opacity=".035"/>
+    </pattern>
+    <clipPath id="scene"><rect width="846" height="262"/></clipPath>
   </defs>
 
-  <g clip-path="url(#frame)">
-    <rect width="1200" height="320" fill="url(#bg)"/>
-    <rect width="1200" height="320" fill="url(#grid)"/>
+  <rect width="846" height="340" fill="#F2EDE1"/>
+  <g clip-path="url(#scene)">
+    <rect width="846" height="262" fill="url(#grid)"/>
 
-    <circle cx="180" cy="60" r="150" fill="#7C9CFF" opacity=".20" filter="url(#blur)">
-      <animate attributeName="cx" values="180;300;180" dur="18s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="1020" cy="270" r="160" fill="#22D3EE" opacity=".20" filter="url(#blur)">
-      <animate attributeName="cx" values="1020;900;1020" dur="22s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="760" cy="40" r="120" fill="#C084FC" opacity=".20" filter="url(#blur)">
-      <animate attributeName="cy" values="40;90;40" dur="20s" repeatCount="indefinite"/>
-    </circle>
+    <path d="M57 40H63M60 37V43" stroke="#1A1613" stroke-width="1.1" opacity=".7" stroke-linecap="round"/><path d="M118 70H122M120 68V72" stroke="#1A1613" stroke-width="1.1" opacity=".7" stroke-linecap="round"/><path d="M166 30H174M170 26V34" stroke="#1A1613" stroke-width="1.1" opacity=".7" stroke-linecap="round"/><path d="M228 58H232M230 56V60" stroke="#1A1613" stroke-width="1.1" opacity=".7" stroke-linecap="round"/><path d="M297 24H303M300 21V27" stroke="#1A1613" stroke-width="1.1" opacity=".7" stroke-linecap="round"/><path d="M358 66H362M360 64V68" stroke="#1A1613" stroke-width="1.1" opacity=".7" stroke-linecap="round"/><path d="M416 38H424M420 34V42" stroke="#1A1613" stroke-width="1.1" opacity=".7" stroke-linecap="round"/><path d="M498 20H502M500 18V22" stroke="#1A1613" stroke-width="1.1" opacity=".7" stroke-linecap="round"/><path d="M557 52H563M560 49V55" stroke="#1A1613" stroke-width="1.1" opacity=".7" stroke-linecap="round"/><path d="M638 26H642M640 24V28" stroke="#1A1613" stroke-width="1.1" opacity=".7" stroke-linecap="round"/><path d="M757 40H763M760 37V43" stroke="#1A1613" stroke-width="1.1" opacity=".7" stroke-linecap="round"/><path d="M798 90H802M800 88V92" stroke="#1A1613" stroke-width="1.1" opacity=".7" stroke-linecap="round"/><path d="M88 120H92M90 118V122" stroke="#1A1613" stroke-width="1.1" opacity=".7" stroke-linecap="round"/><path d="M328 96H332M330 94V98" stroke="#1A1613" stroke-width="1.1" opacity=".7" stroke-linecap="round"/><path d="M608 84H612M610 82V86" stroke="#1A1613" stroke-width="1.1" opacity=".7" stroke-linecap="round"/>
+    <circle cx="60" cy="40" r="2" fill="#1A1613" opacity="0"><animate attributeName="opacity" values=".7;.15;.7" dur="4.2s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="120" cy="70" r="1" fill="#1A1613" opacity="0"><animate attributeName="opacity" values=".7;.15;.7" dur="4.2s" begin="0.7s" repeatCount="indefinite"/></circle><circle cx="170" cy="30" r="3" fill="#1A1613" opacity="0"><animate attributeName="opacity" values=".7;.15;.7" dur="4.2s" begin="1.4s" repeatCount="indefinite"/></circle><circle cx="230" cy="58" r="1" fill="#1A1613" opacity="0"><animate attributeName="opacity" values=".7;.15;.7" dur="4.2s" begin="2.0999999999999996s" repeatCount="indefinite"/></circle><circle cx="300" cy="24" r="2" fill="#1A1613" opacity="0"><animate attributeName="opacity" values=".7;.15;.7" dur="4.2s" begin="2.8s" repeatCount="indefinite"/></circle><circle cx="360" cy="66" r="1" fill="#1A1613" opacity="0"><animate attributeName="opacity" values=".7;.15;.7" dur="4.2s" begin="3.5s" repeatCount="indefinite"/></circle>
+    <path d="M190 91L191.4 94.6L195 96L191.4 97.4L190 101L188.6 97.4L185 96L188.6 94.6Z" fill="#B5341F"/><path d="M450 65L452.0 70.0L457 72L452.0 74.0L450 79L448.0 74.0L443 72L448.0 70.0Z" fill="#B5341F"/><path d="M720 116L721.1 118.9L724 120L721.1 121.1L720 124L718.9 121.1L716 120L718.9 118.9Z" fill="#B5341F"/><path d="M540 110L541.7 114.3L546 116L541.7 117.7L540 122L538.3 117.7L534 116L538.3 114.3Z" fill="#B5341F"/>
 
-    <!-- floating particles -->
-    <g fill="#22D3EE">
-      <circle cx="140" cy="230" r="2.5" opacity=".55">
-        <animate attributeName="cy" values="230;214;230" dur="7s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values=".55;.15;.55" dur="7s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="1060" cy="100" r="2" opacity=".5">
-        <animate attributeName="cy" values="100;116;100" dur="9s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values=".5;.15;.5" dur="9s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="940" cy="220" r="1.8" opacity=".45">
-        <animate attributeName="cy" values="220;206;220" dur="8s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="260" cy="90" r="1.8" opacity=".4">
-        <animate attributeName="cy" values="90;102;90" dur="6.5s" repeatCount="indefinite"/>
-      </circle>
+    <!-- moon -->
+    <circle cx="690" cy="64" r="40" fill="#1A1613"/>
+    <circle cx="676" cy="50" r="6" fill="#F2EDE1" opacity=".3"/>
+    <circle cx="702" cy="78" r="4" fill="#F2EDE1" opacity=".3"/>
+    <circle cx="706" cy="50" r="3" fill="#F2EDE1" opacity=".3"/>
+    <circle cx="686" cy="74" r="3" fill="#F2EDE1" opacity=".3"/>
+
+    <!-- far ridge -->
+    <path d="M0 238V192l70 14 60-22 80 30 60-18 60 24 70-14 70 26 80-18 70 22 80-12 76 16v0z"
+          fill="#FBF7EC" stroke="#6B6154" stroke-width="1.1" opacity=".9"/>
+
+    <!-- fuji -->
+    <path d="M30 238L150 160L215 118L250 92L285 118L350 160L470 238Z" fill="#1A1613"/>
+    <path d="M250 92L285 118L350 160L470 238H360L300 170L270 120Z" fill="#F2EDE1" opacity=".18"/>
+    <path d="M196 130L206 122L214 134L222 120L232 136L240 122L248 138L258 124L266 136L274 122L282 134L290 120L304 130"
+          fill="none" stroke="#F2EDE1" stroke-width="2" opacity=".55"/>
+    <path d="M250 92L196 130M250 92L304 130" stroke="#F2EDE1" stroke-width="1" opacity=".25"/>
+    <path d="M232 148l-4 12 8-8m28 10l6 14 4-12m-62 26l-6 16 10-10" stroke="#F2EDE1" stroke-width="1.2" opacity=".3" fill="none"/>
+
+    <!-- foreground ground -->
+    <rect y="238" width="846" height="3" fill="#1A1613" opacity=".8"/>
+    <path d="M0 241h846v21H0z" fill="#F2EDE1"/>
+
+    <!-- torii -->
+    <g fill="#B5341F">
+      <rect x="742" y="176" width="7" height="65"/>
+      <rect x="786" y="176" width="7" height="65"/>
+      <rect x="732" y="170" width="71" height="7"/>
+      <rect x="736" y="158" width="63" height="6"/>
+      <rect x="740" y="186" width="55" height="4"/>
+      <rect x="762" y="186" width="11" height="20" fill="#F2EDE1"/>
     </g>
 
-    <!-- frame corner ticks -->
-    <g stroke="#DCE4F2" stroke-width="1.5" fill="none">
-      <path d="M24 44V24h20"/><path d="M1176 44V24h-20"/>
-      <path d="M24 276v20h20"/><path d="M1176 276v20h-20"/>
-    </g>
+    <!-- blossoms -->
+    <path d="M0 40 C 30 30 46 46 72 36 C 96 28 112 44 138 38 C 152 35 158 44 166 48" fill="none" stroke="#6B6154" stroke-width="1.2"/>
+    <circle cx="18.0" cy="31.4" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="20.5" cy="33.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="19.6" cy="36.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="16.4" cy="36.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="15.5" cy="33.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="18.0" cy="34.0" r=".9" fill="none" stroke="#B5341F" stroke-width=".8"/><circle cx="36.0" cy="25.4" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="38.5" cy="27.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="37.6" cy="30.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="34.4" cy="30.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="33.5" cy="27.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="36.0" cy="28.0" r=".9" fill="none" stroke="#B5341F" stroke-width=".8"/><circle cx="52.0" cy="37.4" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="54.5" cy="39.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="53.6" cy="42.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="50.4" cy="42.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="49.5" cy="39.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="52.0" cy="40.0" r=".9" fill="none" stroke="#B5341F" stroke-width=".8"/><circle cx="70.0" cy="27.4" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="72.5" cy="29.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="71.6" cy="32.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="68.4" cy="32.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="67.5" cy="29.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="70.0" cy="30.0" r=".9" fill="none" stroke="#B5341F" stroke-width=".8"/><circle cx="86.0" cy="41.4" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="88.5" cy="43.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="87.6" cy="46.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="84.4" cy="46.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="83.5" cy="43.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="86.0" cy="44.0" r=".9" fill="none" stroke="#B5341F" stroke-width=".8"/><circle cx="102.0" cy="33.4" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="104.5" cy="35.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="103.6" cy="38.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="100.4" cy="38.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="99.5" cy="35.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="102.0" cy="36.0" r=".9" fill="none" stroke="#B5341F" stroke-width=".8"/><circle cx="118.0" cy="45.4" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="120.5" cy="47.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="119.6" cy="50.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="116.4" cy="50.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="115.5" cy="47.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="118.0" cy="48.0" r=".9" fill="none" stroke="#B5341F" stroke-width=".8"/><circle cx="134.0" cy="37.4" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="136.5" cy="39.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="135.6" cy="42.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="132.4" cy="42.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="131.5" cy="39.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="134.0" cy="40.0" r=".9" fill="none" stroke="#B5341F" stroke-width=".8"/><circle cx="150.0" cy="49.4" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="152.5" cy="51.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="151.6" cy="54.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="148.4" cy="54.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="147.5" cy="51.2" r="1.9" fill="#B5341F" opacity=".8"/><circle cx="150.0" cy="52.0" r=".9" fill="none" stroke="#B5341F" stroke-width=".8"/>
 
-    <!-- pixel snake cameo -->
-    <g transform="translate(1018 112)" aria-hidden="true">
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0 0; 2.6 -3.6; 0 0; -2.2 1.4; 0 0" dur="5.6s" repeatCount="indefinite"/>
-      <rect x="0" y="32" width="13" height="13" rx="2.6" fill="#7C3AED"><animate attributeName="opacity" values="1;.68;1" dur="2.6s" begin="0.00s" repeatCount="indefinite"/></rect><rect x="16" y="32" width="13" height="13" rx="2.6" fill="#6F45EF"><animate attributeName="opacity" values="1;.68;1" dur="2.6s" begin="0.11s" repeatCount="indefinite"/></rect><rect x="32" y="32" width="13" height="13" rx="2.6" fill="#624FF0"><animate attributeName="opacity" values="1;.68;1" dur="2.6s" begin="0.22s" repeatCount="indefinite"/></rect><rect x="32" y="16" width="13" height="13" rx="2.6" fill="#555AF2"><animate attributeName="opacity" values="1;.68;1" dur="2.6s" begin="0.33s" repeatCount="indefinite"/></rect><rect x="32" y="0" width="13" height="13" rx="2.6" fill="#4864F3"><animate attributeName="opacity" values="1;.68;1" dur="2.6s" begin="0.44s" repeatCount="indefinite"/></rect><rect x="48" y="0" width="13" height="13" rx="2.6" fill="#3B6FF5"><animate attributeName="opacity" values="1;.68;1" dur="2.6s" begin="0.55s" repeatCount="indefinite"/></rect><rect x="64" y="0" width="13" height="13" rx="2.6" fill="#327AE5"><animate attributeName="opacity" values="1;.68;1" dur="2.6s" begin="0.66s" repeatCount="indefinite"/></rect><rect x="64" y="16" width="13" height="13" rx="2.6" fill="#2985D5"><animate attributeName="opacity" values="1;.68;1" dur="2.6s" begin="0.77s" repeatCount="indefinite"/></rect><rect x="64" y="32" width="13" height="13" rx="2.6" fill="#208FC5"><animate attributeName="opacity" values="1;.68;1" dur="2.6s" begin="0.88s" repeatCount="indefinite"/></rect><rect x="80" y="32" width="13" height="13" rx="2.6" fill="#179AB5"><animate attributeName="opacity" values="1;.68;1" dur="2.6s" begin="0.99s" repeatCount="indefinite"/></rect><rect x="96" y="32" width="13" height="13" rx="2.6" fill="#0EA5A5"><animate attributeName="opacity" values="1;.68;1" dur="2.6s" begin="1.10s" repeatCount="indefinite"/></rect>
-      <rect x="104" y="35.2" width="2.6" height="2.6" rx=".8" fill="#081120"/>
-      <path d="M109 38.5h5l3 -2.6m-3 2.6l3 2.6" fill="none" stroke="#0EA5A5" stroke-width="1.5" stroke-linecap="round"><animate attributeName="opacity" values="0;0;1;1;0;0" dur="2.8s" begin=".6s" repeatCount="indefinite"/></path>
-    </g>
-    <rect x="-16" y="50" width="4" height="4" rx="1" fill="#3B6FF5" opacity=".55"><animate attributeName="opacity" values="0;.75;0" dur="3s" begin="0.4s" repeatCount="indefinite"/></rect>
-    <rect x="124" y="4" width="3.5" height="3.5" rx="1" fill="#0EA5A5" opacity=".55"><animate attributeName="opacity" values="0;.75;0" dur="3s" begin="1.6s" repeatCount="indefinite"/></rect>
-    <rect x="118" y="58" width="3" height="3" rx="1" fill="#7C3AED" opacity=".5"><animate attributeName="opacity" values="0;.75;0" dur="3s" begin="2.3s" repeatCount="indefinite"/></rect>
+    <rect width="846" height="340" fill="url(#scan)"/>
   </g>
 
-    <text x="600" y="132" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="-1.5" fill="url(#name)">Rehaan Ahmed</text>
+  <!-- title row -->
+  <line x1="0" y1="262" x2="846" y2="262" stroke="#C9BFA9" stroke-width="1"/>
+  <text x="28" y="300" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="38" font-weight="700" fill="#B5341F">&gt;_</text>
+  <text x="98" y="300" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="38" font-weight="700" letter-spacing="-1" fill="#1A1613">Rehaan Ahmed</text>
+  <text x="818" y="292" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#B5341F">[ Ocean OS ] [ EnterprisePilot ] [ NeuroSense-X ]</text>
+  <text x="100" y="324" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#6B6154">AI / ML · Linux · Automation</text>
+  <text x="818" y="324" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#6B6154" opacity=".8">rehaanahmed742-crypto · REV 01</text>
 
-    <text x="600" y="178" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" fill="#55657E">AI engineer — agentic systems, RAG pipelines, and products that ship</text>
-
-    <g>
-      <rect x="414" y="212" width="372" height="36" rx="18" fill="#FFFFFF" stroke="#DCE4F2"/>
-      <circle cx="438" cy="230" r="4.5" fill="#34D399">
-        <animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/>
-      </circle>
-      <text x="454" y="235" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#33445F">now building · agent memory &amp; retail ops AI</text>
-    </g>
-
-    <rect x="0" y="318" width="1200" height="2" fill="url(#rule)"/>
-  </g>
-  <rect x=".75" y=".75" width="1198.5" height="318.5" rx="19.25" fill="none" stroke="#DCE4F2" stroke-width="1.5"/>
-  </g>
+  <rect x=".75" y=".75" width="844.5" height="338.5" fill="none" stroke="#C9BFA9" stroke-width="1.5"/>
 </svg>
