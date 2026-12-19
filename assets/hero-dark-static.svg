@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Rehaan Ahmed — AI engineer building agentic systems">
+  <style>@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A0F1E"/>
+      <stop offset="100%" stop-color="#0E1730"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#7C9CFF" stroke-opacity=".06" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="name" x1="-60%" y1="0" x2="160%" y2="0" spreadMethod="reflect">
+      <stop offset="0%" stop-color="#7C9CFF"/>
+      <stop offset="50%" stop-color="#5EEAD4"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+      
+    </linearGradient>
+    <linearGradient id="rule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5B8CFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="55"/>
+    </filter>
+    <clipPath id="frame">
+      <rect x="0" y="0" width="1200" height="320" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+
+    <circle cx="180" cy="60" r="150" fill="#5B8CFF" opacity=".30" filter="url(#blur)">
+      
+    </circle>
+    <circle cx="1020" cy="270" r="160" fill="#22D3EE" opacity=".30" filter="url(#blur)">
+      
+    </circle>
+    <circle cx="760" cy="40" r="120" fill="#A855F7" opacity=".30" filter="url(#blur)">
+      
+    </circle>
+
+    <!-- floating particles -->
+    <g fill="#22D3EE">
+      <circle cx="140" cy="230" r="2.5" opacity=".55">
+        
+        
+      </circle>
+      <circle cx="1060" cy="100" r="2" opacity=".5">
+        
+        
+      </circle>
+      <circle cx="940" cy="220" r="1.8" opacity=".45">
+        
+      </circle>
+      <circle cx="260" cy="90" r="1.8" opacity=".4">
+        
+      </circle>
+    </g>
+
+    <!-- frame corner ticks -->
+    <g stroke="#1B2742" stroke-width="1.5" fill="none">
+      <path d="M24 44V24h20"/><path d="M1176 44V24h-20"/>
+      <path d="M24 276v20h20"/><path d="M1176 276v20h-20"/>
+    </g>
+
+    <!-- pixel snake cameo -->
+    <g transform="translate(1018 112)" aria-hidden="true">
+    <g>
+      
+      <rect x="0" y="32" width="13" height="13" rx="2.6" fill="#A78BFA"></rect><rect x="16" y="32" width="13" height="13" rx="2.6" fill="#9E8EFB"></rect><rect x="32" y="32" width="13" height="13" rx="2.6" fill="#9692FC"></rect><rect x="32" y="16" width="13" height="13" rx="2.6" fill="#8D95FD"></rect><rect x="32" y="0" width="13" height="13" rx="2.6" fill="#8599FE"></rect><rect x="48" y="0" width="13" height="13" rx="2.6" fill="#7C9CFF"></rect><rect x="64" y="0" width="13" height="13" rx="2.6" fill="#76ACF6"></rect><rect x="64" y="16" width="13" height="13" rx="2.6" fill="#70BBEE"></rect><rect x="64" y="32" width="13" height="13" rx="2.6" fill="#6ACBE5"></rect><rect x="80" y="32" width="13" height="13" rx="2.6" fill="#64DADD"></rect><rect x="96" y="32" width="13" height="13" rx="2.6" fill="#5EEAD4"></rect>
+      <rect x="104" y="35.2" width="2.6" height="2.6" rx=".8" fill="#081120"/>
+      <path d="M109 38.5h5l3 -2.6m-3 2.6l3 2.6" fill="none" stroke="#5EEAD4" stroke-width="1.5" stroke-linecap="round" opacity=".8"/>
+    </g>
+    <rect x="-16" y="50" width="4" height="4" rx="1" fill="#7C9CFF" opacity=".55"></rect>
+    <rect x="124" y="4" width="3.5" height="3.5" rx="1" fill="#5EEAD4" opacity=".55"></rect>
+    <rect x="118" y="58" width="3" height="3" rx="1" fill="#A78BFA" opacity=".5"></rect>
+  </g>
+
+    <text x="600" y="132" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="-1.5" fill="url(#name)">Rehaan Ahmed</text>
+
+    <text x="600" y="178" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" fill="#8FA0BF">AI engineer — agentic systems, RAG pipelines, and products that ship</text>
+
+    <g>
+      <rect x="414" y="212" width="372" height="36" rx="18" fill="#0F1729" stroke="#1B2742"/>
+      <circle cx="438" cy="230" r="4.5" fill="#34D399">
+        
+      </circle>
+      <text x="454" y="235" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#BFD0EA">now building · agent memory &amp; retail ops AI</text>
+    </g>
+
+    <rect x="0" y="318" width="1200" height="2" fill="url(#rule)"/>
+  </g>
+  <rect x=".75" y=".75" width="1198.5" height="318.5" rx="19.25" fill="none" stroke="#1B2742" stroke-width="1.5"/>
+</svg>

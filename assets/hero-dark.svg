@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Rehaan Ahmed — AI engineer building agentic systems">
+  <style>@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}</style>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0A0F1E"/>
@@ -63,6 +64,19 @@
       <path d="M24 44V24h20"/><path d="M1176 44V24h-20"/>
       <path d="M24 276v20h20"/><path d="M1176 276v20h-20"/>
     </g>
+
+    <!-- pixel snake cameo -->
+    <g transform="translate(1018 112)" aria-hidden="true">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 2.6 -3.6; 0 0; -2.2 1.4; 0 0" dur="5.6s" repeatCount="indefinite"/>
+      <rect x="0" y="32" width="13" height="13" rx="2.6" fill="#A78BFA"><animate attributeName="opacity" values="1;.68;1" dur="2.6s" begin="0.00s" repeatCount="indefinite"/></rect><rect x="16" y="32" width="13" height="13" rx="2.6" fill="#9E8EFB"><animate attributeName="opacity" values="1;.68;1" dur="2.6s" begin="0.11s" repeatCount="indefinite"/></rect><rect x="32" y="32" width="13" height="13" rx="2.6" fill="#9692FC"><animate attributeName="opacity" values="1;.68;1" dur="2.6s" begin="0.22s" repeatCount="indefinite"/></rect><rect x="32" y="16" width="13" height="13" rx="2.6" fill="#8D95FD"><animate attributeName="opacity" values="1;.68;1" dur="2.6s" begin="0.33s" repeatCount="indefinite"/></rect><rect x="32" y="0" width="13" height="13" rx="2.6" fill="#8599FE"><animate attributeName="opacity" values="1;.68;1" dur="2.6s" begin="0.44s" repeatCount="indefinite"/></rect><rect x="48" y="0" width="13" height="13" rx="2.6" fill="#7C9CFF"><animate attributeName="opacity" values="1;.68;1" dur="2.6s" begin="0.55s" repeatCount="indefinite"/></rect><rect x="64" y="0" width="13" height="13" rx="2.6" fill="#76ACF6"><animate attributeName="opacity" values="1;.68;1" dur="2.6s" begin="0.66s" repeatCount="indefinite"/></rect><rect x="64" y="16" width="13" height="13" rx="2.6" fill="#70BBEE"><animate attributeName="opacity" values="1;.68;1" dur="2.6s" begin="0.77s" repeatCount="indefinite"/></rect><rect x="64" y="32" width="13" height="13" rx="2.6" fill="#6ACBE5"><animate attributeName="opacity" values="1;.68;1" dur="2.6s" begin="0.88s" repeatCount="indefinite"/></rect><rect x="80" y="32" width="13" height="13" rx="2.6" fill="#64DADD"><animate attributeName="opacity" values="1;.68;1" dur="2.6s" begin="0.99s" repeatCount="indefinite"/></rect><rect x="96" y="32" width="13" height="13" rx="2.6" fill="#5EEAD4"><animate attributeName="opacity" values="1;.68;1" dur="2.6s" begin="1.10s" repeatCount="indefinite"/></rect>
+      <rect x="104" y="35.2" width="2.6" height="2.6" rx=".8" fill="#081120"/>
+      <path d="M109 38.5h5l3 -2.6m-3 2.6l3 2.6" fill="none" stroke="#5EEAD4" stroke-width="1.5" stroke-linecap="round"><animate attributeName="opacity" values="0;0;1;1;0;0" dur="2.8s" begin=".6s" repeatCount="indefinite"/></path>
+    </g>
+    <rect x="-16" y="50" width="4" height="4" rx="1" fill="#7C9CFF" opacity=".55"><animate attributeName="opacity" values="0;.75;0" dur="3s" begin="0.4s" repeatCount="indefinite"/></rect>
+    <rect x="124" y="4" width="3.5" height="3.5" rx="1" fill="#5EEAD4" opacity=".55"><animate attributeName="opacity" values="0;.75;0" dur="3s" begin="1.6s" repeatCount="indefinite"/></rect>
+    <rect x="118" y="58" width="3" height="3" rx="1" fill="#A78BFA" opacity=".5"><animate attributeName="opacity" values="0;.75;0" dur="3s" begin="2.3s" repeatCount="indefinite"/></rect>
+  </g>
 
     <text x="600" y="132" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="-1.5" fill="url(#name)">Rehaan Ahmed</text>
 

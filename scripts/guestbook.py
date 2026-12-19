@@ -16,6 +16,7 @@ README = Path(__file__).resolve().parent.parent / "README.md"
 START = "<!-- GUESTBOOK:START -->"
 END = "<!-- GUESTBOOK:END -->"
 MAX_ENTRIES = 8
+ENTRY_RE = re.compile(r"^- \*\*@([A-Za-z0-9-]+)\*\*")
 
 
 def clean(text: str) -> str:
@@ -27,8 +28,25 @@ def clean(text: str) -> str:
     return text
 
 
+def avatar(author: str) -> str:
+    return (
+        f'<img src="https://github.com/{author}.png?size=32" '
+        'width="20" height="20" alt="">'
+    )
+
+
+def normalize(entry: str) -> str:
+    """Add an avatar to older entries written before avatars existed."""
+    if "<img" in entry:
+        return entry
+    match = ENTRY_RE.match(entry)
+    if not match:
+        return entry
+    return f"- {avatar(match.group(1))} " + entry[2:]
+
+
 def main() -> int:
-    author = re.sub(r"[^A-Za-z0-9-]", "", os.environ.get("AUTHOR", "")) or "someone"
+    author = re.sub(r"[^A-Za-z0-9-]", "", os.environ.get("AUTHOR", ""))
     body = clean(os.environ.get("BODY", ""))
     if not body:
         print("empty guestbook message; skipping", file=sys.stderr)
@@ -41,15 +59,16 @@ def main() -> int:
 
     head, rest = text.split(START, 1)
     section, tail = rest.split(END, 1)
-    entries = [ln.strip() for ln in section.splitlines() if ln.strip().startswith("- ")]
+    entries = [normalize(ln.strip()) for ln in section.splitlines() if ln.strip().startswith("- ")]
 
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    entries.insert(0, f"- **@{author}** · {today} — {body}")
+    prefix = f"{avatar(author)} " if author else ""
+    entries.insert(0, f"- {prefix}**@{author or 'someone'}** · {today} — {body}")
     entries = entries[:MAX_ENTRIES]
 
     new_section = "\n" + "\n".join(entries) + "\n"
     README.write_text(f"{head}{START}{new_section}{END}{tail}", encoding="utf-8")
-    print(f"guestbook: added @{author} ({len(entries)} entries kept)")
+    print(f"guestbook: added @{author or 'someone'} ({len(entries)} entries kept)")
     return 0
 
 

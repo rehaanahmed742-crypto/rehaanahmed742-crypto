@@ -14,6 +14,14 @@ jobs:
   snake:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v7
+
+      - name: Render activity charts and live badges
+        run: python3 scripts/activity_chart.py --out dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: ${{ github.repository_owner }}
+
       - uses: Platane/snk@v3
         id: snake
         with:
@@ -22,7 +30,22 @@ jobs:
             dist/github-contribution-grid-snake.svg?color_snake=#5B8CFF&color_dots=#EBEDF0,#C7D2E5,#93B4F5,#5B8CFF,#3A5FA8
             dist/github-contribution-grid-snake-dark.svg?color_snake=#7C9CFF&color_dots=#1B2742,#233A5E,#3A5FA8,#5B8CFF,#7C9CFF
 
-      - uses: crazy-max/ghaction-github-pages@v4
+      - name: Freeze snake animation for prefers-reduced-motion
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+
+          freeze = (
+              "<style>@media (prefers-reduced-motion:reduce)"
+              "{*{animation:none!important;transition:none!important}}</style>"
+          )
+          for path in Path("dist").glob("github-contribution-grid-snake*.svg"):
+              svg = path.read_text(encoding="utf-8")
+              if "prefers-reduced-motion" not in svg and "</svg>" in svg:
+                  path.write_text(svg.replace("</svg>", freeze + "</svg>", 1), encoding="utf-8")
+          PY
+
+      - uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
           build_dir: dist
